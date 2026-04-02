@@ -1,0 +1,149 @@
+.category-buttons, .tab-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+
+.category-buttons button, .tab-buttons button {
+  padding: 0.2rem 0.6rem;
+  font-size: 0.75rem;
+  border: 2px solid #c94a3c;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #c94a3c;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.category-buttons button:not(.active):hover {
+  background-color: #c94a3c;
+  color: white;
+  transform: scale(1.05);
+}
+
+.category-buttons button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #c94a3c;
+}
+
+.category-buttons button.active {
+  background-color: #c94a3c;
+  color: white;
+  border-color: #c94a3c;
+}
+
+/*tabs button*/
+.tab-buttons button:not(.active):hover {
+  background-color: #c94a3c;
+  color: white;
+  transform: scale(1.05);
+}
+
+.tab-buttons button:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #c94a3c;
+}
+
+.tab-buttons button.active {
+  background-color: #c94a3c;
+  color: white;
+  border-color: #c94a3c;
+}
+
+/*pizza*/
+.pizza-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem auto;
+  max-width: 600px;
+}
+
+.pizza-list li {
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.pizza-list .price {
+  color: #c94a3c; 
+  font-weight: 500;
+}
+
+
+.menu-section {
+  display: none;
+}
+
+.menu-section.active {
+  display: block;
+}
+
+li {
+  display: flex;
+  justify-content: space-between; /* emri majtas, çmimi djathtas */
+  align-items: center;             /* në të njëjtën linjë vertikalisht */
+  flex-wrap: wrap;                 /* lejon përshkrimin të thyejë linjën */
+}
+
+li span:first-child {
+  text-align: left;
+  flex-grow: 1;                   /* zgjerohet për hapësirë */
+  margin-right: 1rem;
+}
+
+li .price {
+  white-space: nowrap;
+  font-weight: bold;
+  flex-shrink: 0;                 /* mos tkurret */
+}
+
+li small {
+  display: block;
+  font-size: 0.85rem;
+  color: #777;
+  text-align: left;
+}
+
+/*img mengjesi*/
+.section-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  background-color: #000; /* sfond i zi që duket më mirë nëse ka boshllëk */
+}
+
+/* Fotoja brenda seksionit */
+.section-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain; /* ✅ tregon tërë foton pa e prerë */
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+/* Efekt kur kalon miun mbi foto */
+.section-image img:hover {
+  transform: scale(1.03);
+}
+
+/* 📱 Për telefona */
+@media (max-width: 768px) {
+  .section-image {
+    border-radius: 10px;
+    margin-bottom: 1rem;
+  }
+
+  .section-image img {
+    border-radius: 10px;
+  }
+}
+
